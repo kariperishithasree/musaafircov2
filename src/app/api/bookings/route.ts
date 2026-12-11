@@ -10,6 +10,9 @@ const bookingSchema = z.object({
   email: z.string().trim().email('Enter a valid email address'),
   phone: z.string().trim().min(7, 'Enter a valid phone or WhatsApp number'),
   travellers: z.coerce.number().int().min(1).max(20).optional().default(1),
+  batchDate: z.string().trim().optional().default(''),
+  totalAmount: z.coerce.number().nonnegative().optional(),
+  paymentRef: z.string().trim().optional().default(''),
 })
 
 export interface BookingRecord {
@@ -20,6 +23,9 @@ export interface BookingRecord {
   email: string
   phone: string
   travellers: number
+  batchDate?: string
+  totalAmount?: number
+  paymentRef?: string
   createdAt: string
 }
 

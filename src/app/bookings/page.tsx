@@ -48,7 +48,10 @@ export default async function BookingsPage() {
                   <div key={b.id} className="rounded-2xl bg-sand p-4 border border-stone/10">
                     <p className="font-semibold text-forest">{b.tripTitle}</p>
                     <p className="text-xs text-stone mt-1">
-                      {b.travellers} traveller{b.travellers > 1 ? 's' : ''} &middot; {b.phone}
+                      {b.travellers} ticket{b.travellers > 1 ? 's' : ''}
+                      {b.batchDate ? ` · ${b.batchDate}` : ''}
+                      {b.totalAmount ? ` · ₹${b.totalAmount.toLocaleString('en-IN')}` : ''}
+                      {b.paymentRef ? ` · Ref: ${b.paymentRef}` : ''}
                     </p>
                   </div>
                 ))}

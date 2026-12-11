@@ -126,7 +126,10 @@ export default function AdminPage() {
                     <div key={b.id} className="rounded-2xl bg-sand p-4 border border-stone/10">
                       <p className="font-semibold text-forest">{b.tripTitle}</p>
                       <p className="text-xs text-stone mt-1">
-                        {b.name} &middot; {b.email} &middot; {b.phone} &middot; {b.travellers} traveller{b.travellers > 1 ? 's' : ''}
+                        {b.name} &middot; {b.email} &middot; {b.phone} &middot; {b.travellers} ticket{b.travellers > 1 ? 's' : ''}
+                        {b.batchDate ? ` · ${b.batchDate}` : ''}
+                        {b.totalAmount ? ` · ₹${b.totalAmount.toLocaleString('en-IN')}` : ''}
+                        {b.paymentRef ? ` · Ref: ${b.paymentRef}` : ''}
                       </p>
                     </div>
                   ))}

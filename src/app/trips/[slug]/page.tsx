@@ -87,7 +87,7 @@ export default async function TripDetailPage({
                   <h2 className="font-display text-2xl font-bold text-forest mb-6 flex items-center gap-2">
                     <Camera size={22} className="text-sunset" /> Moments from the trail
                   </h2>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
                     {galleryPhotos.map((src, idx) => (
                       <div
                         key={src}
@@ -174,8 +174,8 @@ export default async function TripDetailPage({
               )}
             </div>
 
-            {/* Right column — booking CTA (desktop) */}
-            <aside className="hidden lg:block w-80 shrink-0">
+            {/* Right column — booking CTA (desktop sidebar + mobile sticky bar) */}
+            <aside className="lg:w-80 shrink-0">
               <BookingCTA trip={trip} />
             </aside>
           </div>

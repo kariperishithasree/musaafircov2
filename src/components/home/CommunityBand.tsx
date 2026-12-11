@@ -305,7 +305,7 @@ export default function CommunityBand({ isPageHeader = false }: CommunityBandPro
           <RevealOnScroll delay={0.2}>
             <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-4 items-stretch">
               {/* Left tall photo */}
-              <div className="relative rounded-2xl overflow-hidden bg-forest-light border border-white/10 min-h-[260px] sm:min-h-[480px]">
+              <div className="relative rounded-2xl overflow-hidden bg-forest-light border border-white/10 aspect-[4/5] sm:aspect-auto sm:min-h-[480px]">
                 <Image
                   src="/images/past-events/madhyamaheshwar-summit.jpg"
                   alt="MusaafirCo trekkers at Madhyamaheshwar summit"
@@ -323,7 +323,7 @@ export default function CommunityBand({ isPageHeader = false }: CommunityBandPro
                   </p>
                 </div>
 
-                <div className="relative rounded-2xl overflow-hidden bg-forest-light border border-white/10 flex-1 min-h-[220px] sm:min-h-[280px]">
+                <div className="relative rounded-2xl overflow-hidden bg-forest-light border border-white/10 aspect-[4/5] sm:aspect-auto sm:flex-1 sm:min-h-[280px]">
                   <Image
                     src="/images/past-events/goa-group.jpg"
                     alt="MusaafirCo group sunset in Goa"
